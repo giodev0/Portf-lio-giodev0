@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giovana Fernandes - Portfólio</title>
+</head>
+<link rel="stylesheet" href="style.css"> <!-- link = conecta um arquivo externo (aqui, o CSS) -->
+<body>
+    <header> <!-- header = topo da página: logo, menu, ações principais -->
+        <div class="logo"> <!-- div = caixa genérica, só pra agrupar/estilizar -->
+            <span class="logo-nome">Giovana Fernandes</span> <!-- span = texto pontual, na linha, sem quebrar -->
+        </div>
+        <nav> <!-- nav = bloco com os links de navegação principal -->
+            <ul> <!-- ul = a lista inteira (a "caixa" dos itens) -->
+                <li><a href="#sobre">Sobre</a></li> <!-- li = cada item, um por um, dentro da ul -->
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <a href="#contato" class="botao-contato">Entrar em Contato</a> <!-- a = link (âncora), leva a outro lugar/seção -->
+    </header>
+    
+    <section class="hero"> <!-- section = bloco de conteúdo, com título e subtítulo -->
+        <div class="hero-texto">
+            <h1>Olá, eu sou a <br><span class="destaque">Giovana Fernandes</span> <img src="images/coracao.png" alt="coração" class="icone-coracao"></h1> <!-- h1 = título principal, o mais importante da página | img = imagem (sem tag de fechamento) -->
+             <p> <!-- p = parágrafo, bloco de texto normal -->
+            Estudante de Ciência da Computação transformando problemas
+            em soluções digitais. Foco em desenvolvimento web e mobile,
+            UX/UI e produto — sempre da ideia até a entrega.
+            </p>
+        
+            <div class="hero-botoes">
+            <a href="#projetos" class="botao-primario">Ver meus projetos</a>
+            <a href="#contato" class="botao-secundario">Vamos conversar</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+        <div class="card-foto">
+            <img src="images/foto-perfil.jpeg" alt="Foto da Giovana">
+        </div>
+        <span class="badge-open">open to work</span>
+    </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+    <span class="tag">// sobre mim</span>
+    <div class="sobre-card">
+
+        <div class="sobre-texto">
+            <h2>Base técnica, olhar de produto e muita vontade de aprender.</h2> <!-- h2 = subtítulo, um degrau abaixo do h1 -->
+
+            <p>
+                Atualmente sou bolsista de inovação no Unifor Hub, onde dou
+                apoio ao ecossistema de startups da universidade — das frentes
+                de aceleração e incubação até a organização de atividades e o
+                contato com empreendedores.
+            </p>
+
+            <p>
+                Gosto de acompanhar um projeto do começo ao fim, pensando em
+                interface, experiência e no que faz sentido pro negócio.
+            </p>
+        </div>
+
+        <div class="sobre-quadros">
+
+            <div class="quadro quadro-rosa">
+                <h3>Unifor</h3> <!-- h3 = subtítulo menor, um degrau abaixo do h2 -->
+                <p>Ciência da Computação · 2025-2029</p>
+            </div>
+
+            <div class="quadro quadro-roxo">
+                <h3>Unifor Hub</h3> <!-- h3 = subtítulo menor, um degrau abaixo do h2 -->
+                <p>Bolsista de inovação · 2025</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+<section id="projetos" class="projetos">
+
+    <span class="tag">// meus projetos</span>
+    <h2>Coisinhas que eu construí 🚀</h2>
+
+    <div class="projetos-grid">
+
+        <!-- Projeto 1: Mercadinho do Troco -->
+        <article class="card-projeto">
+            <div class="card-icone card-icone-rosa">
+                <img src="images/carrinho.png" alt="Ícone de carrinho de compras">
+            </div>
+            <div class="card-conteudo">
+                <span class="card-techs">Godot · ESP32 · EdTech</span>
+                <h3>Mercadinho do Troco</h3>
+                <p>
+                    Jogo educacional para apoiar o ensino de matemática
+                    no Ensino Fundamental — da identificação do problema
+                    até a entrega da solução.
+                </p>
+                <div class="card-tags">
+                    <span class="tag-projeto">Godot</span>
+                    <span class="tag-projeto">ESP32</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Projeto 2: ObraFlow -->
+        <article class="card-projeto">
+            <div class="card-icone card-icone-roxo">
+                <img src="images/em-construcao.png" alt="Ícone de em construção">
+            </div>
+            <div class="card-conteudo">
+                <span class="card-techs">Figma · Protótipo mobile</span>
+                <h3>ObraFlow</h3>
+                <p>
+                    Protótipo mobile para gestão de obras civis:
+                    dashboard de progresso, controle de materiais,
+                    chat entre equipes e anexos.
+                </p>
+                <div class="card-tags">
+                    <span class="tag-projeto">UX/UI</span>
+                    <span class="tag-projeto">Figma</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Projeto 3: Culture Explorer -->
+        <article class="card-projeto">
+            <div class="card-icone card-icone-verde">
+                <img src="images/no-mundo-todo.png" alt="Ícone do culture Explorer">
+            </div>
+            <div class="card-conteudo">
+                <span class="card-techs">JavaScript · Expo</span>
+                <h3>Culture Explorer</h3>
+                <p>
+                    App mobile para registro de feedbacks em espaços
+                    culturais — teatros, museus e centros culturais.
+                </p>
+                <div class="card-tags">
+                    <span class="tag-projeto">JavaScript</span>
+                    <span class="tag-projeto">Expo</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Projeto 4: Desenvolvimento Mobile -->
+        <article class="card-projeto">
+            <div class="card-icone card-icone-rosa-claro">
+                <img src="images/notebook.png" alt="Ícone de notebook">
+            </div>
+            <div class="card-conteudo">
+                <span class="card-techs">JavaScript · Expo Snack</span>
+                <h3>Desenvolvimento Mobile</h3>
+                <p>
+                    Conjunto de aplicações com foco em interfaces
+                    responsivas e experiência do usuário.
+                </p>
+                <div class="card-tags">
+                    <span class="tag-projeto">Responsivo</span>
+                    <span class="tag-projeto">UX</span>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+<section id="skills" class="skills">
+
+    <span class="tag">// minhas skills</span>
+    <h2>Caixa de ferramentas</h2>
+
+    <div class="skills-grid">
+
+        <!--skill1: programação-->
+        <article class="card-skill">
+            <div class="skill-icone">
+                <img src="images/programacao.png" alt="Ícone de programação">
+            </div>
+            <h3>Programação</h3>
+            <div class="skills-tags">
+                <span class="tag1">JavaScript</span>
+                <span class="tag1">Java</span>
+                <span class="tag1">Python</span>
+                <span class="tag1">Node.js</span>
+                <span class="tag1">React</span>
+                <span class="tag1">HTML</span>
+                <span class="tag1">CSS</span>
+            </div>
+        </article>
+
+        <!-- Skill 2: Design & Produto -->
+        <article class="card-skill">
+            <div class="skill-icone">
+                <img src="images/pintar.png" alt="Ícone de design e produto">
+            </div>
+            <h3>Design & Produto</h3>
+            <div class="skills-tags">
+                <span class="tag1">UX/UI</span>
+                <span class="tag1">Figma</span>
+                <span class="tag1">Prototipagem</span>
+                <span class="tag1">Design Thinking</span>
+            </div>
+        </article>
+
+         <!-- Skill 3: Dev & Automação -->
+        <article class="card-skill">
+            <div class="skill-icone">
+                <img src="images/competencia.png" alt="Ícone de competências">
+            </div>
+            <h3>Dev &amp; Competências </h3>
+            <div class="skill-pills">
+                <span class="pill">Trabalho em equipe</span>
+                <span class="pill">Comunicação</span>
+                <span class="pill">Responsabilidade</span>
+                <span class="pill">Criatividade</span>
+                <span class="pill">Organização</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section id ="contato" class="contato">
+    <span class="Bora trabalhar juntos?"
+    <h2>Vamos construir algo juntos ;)</h2>
+
+    <p>
+        Tô aberta a novas oportunidades e projetos.
+        me chame em qualquer rede abaixo ou me mande um e-mail. Bora conversar!
+    </p>
+    <a href="mailto:gio.fer@edu.unifor.br" class="botao-email">
+        gio.fer@edu.unifor.br
+    </a>
+
+    <div class="redes-sociais">
+        <a href="https://www.linkedin.com/in/giovana-fernandes-/" target="_blank">
+        </a>
+
+        <a href="https://github.com/giodev0" target="_blank" class="botao-github">
+            </a>
+        </a>
+         <a href="https://instagram.com/giodev0/" target="_blank" class="botao-instagram">
+            </a>
+             
+    </section>
+</section>
+
+
+</body>
+</html>
